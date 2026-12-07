@@ -37,8 +37,8 @@ foreach ($f in @('mysql-health.ps1', 'mysql-health.bat')) {
     Write-Host "Installed $f -> $XamppDir" -ForegroundColor Green
 }
 Copy-Item -LiteralPath (Join-Path $here 'README.md') `
-          -Destination (Join-Path $XamppDir 'mysql-health-README.md') -Force
-Write-Host "Installed README -> $XamppDir\mysql-health-README.md" -ForegroundColor Green
+          -Destination (Join-Path $XamppDir 'mysql-health-README.txt') -Force
+Write-Host "Installed README -> $XamppDir\mysql-health-README.txt" -ForegroundColor Green
 
 if ($Schedule) {
     $ps  = (Get-Command powershell.exe).Source
